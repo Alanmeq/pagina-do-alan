@@ -1,0 +1,100 @@
+            body {
+                background-color: #f0f0f0;
+                font-family: Arial, sans-serif;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+            }
+            h1 {
+                color: darkblue; 
+            }
+            header {
+                text-align: center;
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+            h2 {
+                color: darkblue;
+                font-size: 24px
+            }
+            p {
+                line-height: 1.6;
+            }
+            main {
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            th, td {
+                border: 1px solid #ccc;
+                padding: 8px;
+                text-align: left;
+            }
+            th {
+                background-color: darkblue;
+                color: white;
+            }
+            img {
+                width: 200px;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 50%;
+            }
+            a {
+                display: inline-block;
+                background-color: darkblue;
+                color: white;
+                padding: 10px 20px;
+                border-radius: 20px;
+                text-decoration: none;
+                margin-top: 15px;
+            }
+            a:hover {
+                background-color: blue;
+            }
+            button { 
+                background-color: darkblue;
+                color: white;
+                border: none;
+                border-radius: 20px;
+                padding: 10px 20px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: blue;
+            }
+            input, textarea {
+                width: 100%;
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                box-sizing: border-box;
+            }
+            footer {
+                text-align: center;
+                color: #666;
+                padding: 15px;
+            }
+            .nome {
+                color: darkblue;
+                font-weight: bold;
+            }
+            ul {
+                padding: 0;
+                display: flex;
+                gap: 10px;
+                list-style: none;
+            }
+            ul li { 
+                font-weight: blod;
+                color: darkblue;
+                padding: 10px 20px;
+                background-color: #e8eefc;
+                border-radius: 20px;
+            }
